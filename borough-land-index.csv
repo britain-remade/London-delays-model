@@ -1,0 +1,33 @@
+Borough,"Average house price, all homes (UK HPI, Aug 2026, £)","MHCLG residential land value per home (£, Oct 2023 values)",MHCLG value converted from houses to flat equivalent
+Barking and Dagenham,369881,63167,no
+Barnet,592892,163667,no
+Bexley,414833,73518,yes
+Brent,555687,167842,no
+Bromley,520253,119577,yes
+Camden,798486,350789,no
+Croydon,396718,101944,no
+Ealing,589875,176208,no
+Enfield,474855,136889,no
+Greenwich,462868,184925,no
+Hackney,619408,292769,no
+Hammersmith and Fulham,754825,484750,no
+Haringey,633221,174050,no
+Harrow,532173,148929,no
+Havering,444572,101636,no
+Hillingdon,482137,116444,no
+Hounslow,528051,164474,no
+Islington,654286,334500,no
+Kensington and Chelsea,1204072,658267,no
+Kingston upon Thames,597587,94793,yes
+Lambeth,540198,306536,no
+Lewisham,486416,168615,no
+Merton,623791,192812,no
+Newham,388045,168850,no
+Redbridge,484378,103250,no
+Richmond upon Thames,813931,131695,yes
+Southwark,569160,244769,no
+Sutton,458954,121786,no
+Tower Hamlets,447950,246900,no
+Waltham Forest,532212,155316,no
+Wandsworth,694210,324441,no
+Westminster,887206,628474,no
