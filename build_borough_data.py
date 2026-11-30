@@ -1,4 +1,4 @@
-"""Rebuild the borough delay figures from Serac Technologies exports.
+"""Rebuild the borough delay figures from Serac Group exports.
 
 The raw Serac files are licensed data and are NOT included in this package.
 Usage:
