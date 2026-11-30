@@ -17,7 +17,7 @@ Each figure is shown in total, per home and per m² of new floorspace.
 
 ## The planning data
 
-Source: [Serac Technologies](https://seractech.co.uk). Britain Remade analysed 15,980 London planning decisions on schemes of 1–25 homes. The calculator uses the 7,953 that approved new homes, timed from validation to decision. It leaves out refused applications, which are decided faster and never go ahead, change-of-use applications, and the City of London.
+Source: [Serac Group](https://www.serac-group.co.uk). Britain Remade analysed 15,980 London planning decisions on schemes of 1–25 homes. The calculator uses the 7,953 that approved new homes, timed from validation to decision. It leaves out refused applications, which are decided faster and never go ahead, change-of-use applications, and the City of London.
 
 | Scheme size | Statutory deadline | Decisions used | Period |
 |---|---|---|---|
@@ -86,7 +86,7 @@ The Delay Tax is a minimum. It leaves out:
 
 ## Sources
 
-* [Serac Technologies](https://seractech.co.uk): planning decision data.
+* [Serac Group](https://www.serac-group.co.uk): planning decision data.
 * Greater London Authority, *London Small Site Design Code*, consultation draft, September 2026.
 * MHCLG, [Land value estimates for policy appraisal 2023](https://www.gov.uk/government/publications/land-value-estimates-for-policy-appraisal-2023) (published March 2026).
 * HM Land Registry, UK House Price Index, August 2026, via [GREM Capital](https://home.grem.capital/en/prices/united-kingdom/london).
