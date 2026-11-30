@@ -52,8 +52,7 @@ All the data lives in the `<script>` near the bottom of `index.html`:
 | Defaults | `const DEFAULTS = {...}` | Interest rate (0.15), share borrowed (0.5) and plot price setting. |
 | Project types | `const PROJECTS = [...]` | Homes (typical, min, max), plot size, floor area per home and descriptions. |
 
-The version on claude.ai is separate; changes to this file don't affect it.
 
 ## Credits
 
-Planning data: [Serac Technologies](https://seractech.co.uk). Land values: MHCLG. House prices: HM Land Registry UK House Price Index. Design rules: Greater London Authority, *London Small Site Design Code* (draft for consultation, 2026). Analysis and calculator: Britain Remade.
+Planning data: [Serac Group](https://www.serac-group.co.uk). Land values: MHCLG. House prices: HM Land Registry UK House Price Index. Design rules: Greater London Authority, *London Small Site Design Code* (draft for consultation, 2026). Analysis and calculator: Britain Remade.
